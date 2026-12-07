@@ -54,13 +54,13 @@ PostgreSQL &amp; MySQL · MongoDB &amp; Redis · Schema design &amp; hardening �
 <div align="center">
 
 <sub><b>LANGUAGES &amp; FRAMEWORKS</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=py,nodejs,rust,ts,js,go,bash,express,fastapi,flask&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,nodejs,rust,ts,js,go,bash,express,fastapi,flask&theme=dark&perline=5" width="260" />
 
 <sub><b>DATABASES</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark&perline=5" width="260" />
 
 <sub><b>PLATFORMS &amp; TOOLS</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=linux,kali,docker,nginx,aws,git,github,postman,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,kali,docker,nginx,aws,git,github,postman,vscode&theme=dark&perline=5" width="260" />
 
 </div>
 
