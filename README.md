@@ -38,25 +38,14 @@ motto:     "Find the way in. Then help close it."
 
 ## <img src="https://api.iconify.design/tabler/target-arrow.svg?color=%23a855f7" width="26" /> Specializations
 
-<table align="center">
-<tr>
-<td align="center" width="33%">
-<img src="https://api.iconify.design/tabler/shield-lock.svg?color=%23a855f7" width="52" /><br/>
-<b>Offensive Security</b><br/>
-<sub>Web &amp; API pentesting<br/>OWASP Top 10 / API Top 10<br/>Recon &amp; exploitation<br/>Vulnerability reporting</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://api.iconify.design/tabler/code.svg?color=%23a855f7" width="52" /><br/>
-<b>Development</b><br/>
-<sub>Python automation &amp; tooling<br/>Node.js REST / GraphQL APIs<br/>Rust for fast, safe tools<br/>Secure-by-design code</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://api.iconify.design/tabler/database.svg?color=%23a855f7" width="52" /><br/>
-<b>Databases</b><br/>
-<sub>PostgreSQL &amp; MySQL<br/>MongoDB &amp; Redis<br/>Schema design &amp; hardening<br/>SQLi / NoSQLi testing</sub>
-</td>
-</tr>
-</table>
+<img src="https://api.iconify.design/tabler/shield-lock.svg?color=%23a855f7" width="20" /> **Offensive Security**<br/>
+Web &amp; API pentesting · OWASP Top 10 / API Top 10 · Recon &amp; exploitation · Vulnerability reporting
+
+<img src="https://api.iconify.design/tabler/code.svg?color=%23a855f7" width="20" /> **Development**<br/>
+Python automation &amp; tooling · Node.js REST / GraphQL APIs · Rust for fast, safe tools · Secure-by-design code
+
+<img src="https://api.iconify.design/tabler/database.svg?color=%23a855f7" width="20" /> **Databases**<br/>
+PostgreSQL &amp; MySQL · MongoDB &amp; Redis · Schema design &amp; hardening · SQLi / NoSQLi testing
 
 <br/>
 
