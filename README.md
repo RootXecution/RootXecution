@@ -119,8 +119,6 @@ PostgreSQL &amp; MySQL · MongoDB &amp; Redis · Schema design &amp; hardening �
 
 <img src="https://streak-stats.demolab.com?user=RootXecution&theme=dark&hide_border=true&background=0d1117&ring=a855f7&fire=c084fc&currStreakNum=f5f3ff&currStreakLabel=a855f7&sideNums=f5f3ff&sideLabels=c9d1d9&dates=8b949e&stroke=3b0764" width="70%" />
 
-<img src="https://ghchart.rshah.org/a855f7/RootXecution" width="100%" alt="contribution chart" />
-
 </div>
 
 <br/>
