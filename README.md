@@ -125,7 +125,7 @@ motto:     "If it has an endpoint, I'll find the way in, then help you close it.
 
 <div align="center">
 
-<img src="https://github-stats-alpha.vercel.app/api?username=RootXecution&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=c084fc&text_color=c9d1d9" height="170" />
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=RootXecution&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=c084fc&text_color=c9d1d9" height="170" />
 <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=RootXecution&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9" height="170" />
 
 <img src="https://streak-stats.demolab.com?user=RootXecution&theme=dark&hide_border=true&background=0d1117&ring=a855f7&fire=c084fc&currStreakNum=f5f3ff&currStreakLabel=a855f7&sideNums=f5f3ff&sideLabels=c9d1d9&dates=8b949e&stroke=3b0764" width="70%" />
