@@ -2,149 +2,145 @@
   Profile README for github.com/RootXecution
   Lives in the repo  RootXecution/RootXecution  (same name as the username)
   To add socials: uncomment the lines in "Connect" and replace the # with your links
+  Colours: #a855f7 (purple)  #c084fc (light purple)  #3b0764 (deep purple)  #0d1117 (background)
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d1f,100:00ff41&height=220&section=header&text=RootXecution&fontSize=64&fontColor=00ff41&animation=fadeIn&fontAlignY=36&desc=Ethical%20Hacker%20%E2%80%A2%20API%20Pentester%20%E2%80%A2%20Developer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:3b0764,100:a855f7&height=220&section=header&text=RootXecution&fontSize=64&fontColor=f5f3ff&animation=fadeIn&fontAlignY=36&desc=Penetration%20Tester%20%E2%80%A2%20API%20Security%20%E2%80%A2%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/RootXecution">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=640&lines=%24+whoami;Ethical+Hacker+%7C+API+Pentester;Python+%E2%80%A2+Node.js+%E2%80%A2+Rust+%E2%80%A2+Databases;I+break+things+so+they+get+built+safer;%24+sudo+make+the+internet+secure" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=640&lines=%24+whoami;Penetration+Tester+%7C+API+Security;Python+%E2%80%A2+Node.js+%E2%80%A2+Rust+%E2%80%A2+Databases;I+break+things+so+they+get+built+safer;%24+sudo+find+%2F+-name+%22*vuln*%22" alt="typing" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=RootXecution&label=Profile%20Views&color=00ff41&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/RootXecution?label=Followers&style=for-the-badge&color=0d1117&labelColor=00ff41&logo=github&logoColor=black" alt="followers" />
-<img src="https://img.shields.io/badge/Status-Hunting%20Bugs-00ff41?style=for-the-badge&labelColor=0d1117" alt="status" />
+<img src="https://komarev.com/ghpvc/?username=RootXecution&label=Profile%20Views&color=a855f7&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/github/followers/RootXecution?label=Followers&style=for-the-badge&color=3b0764&labelColor=a855f7&logo=github&logoColor=white" alt="followers" />
+<img src="https://img.shields.io/badge/Status-Breaking%20APIs-a855f7?style=for-the-badge&labelColor=3b0764" alt="status" />
 
 </div>
 
----
+<br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" /> About Me
+## <img src="https://api.iconify.design/tabler/terminal-2.svg?color=%23a855f7" width="26" /> About Me
 
-```bash
-┌──(root㉿github)-[~]
-└─$ cat about_me.txt
+```yaml
+name:      RootXecution
+role:      Penetration Tester & Developer
+focus:     [Web & API security, Recon, Exploitation, Secure code]
+languages: [Python, Node.js, Rust, TypeScript, Go, Bash]
+databases: [PostgreSQL, MySQL, MongoDB, Redis, SQLite]
+motto:     "If it has an endpoint, I'll find the way in, then help you close it."
 ```
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" width="20" /> **Ethical hacker & penetration tester**: web apps, APIs and the infra behind them
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Left.png" width="20" /> **API security specialist**: auth flaws, BOLA/IDOR, injection, rate-limit bypass, JWT abuse
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="20" /> **Full-stack builder**: Python, Node.js and Rust for tools, backends and automation
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="20" /> **Database security**: SQL & NoSQL design, hardening and injection testing
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="20" /> **Motto:** *"If it has an endpoint, I'll find the way in, then help you close it."*
+<br/>
 
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Bullseye.png" width="32" /> Specializations
+## <img src="https://api.iconify.design/tabler/target-arrow.svg?color=%23a855f7" width="26" /> Specializations
 
 <table align="center">
 <tr>
 <td align="center" width="33%">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="56" /><br/>
+<img src="https://api.iconify.design/tabler/shield-lock.svg?color=%23a855f7" width="52" /><br/>
 <b>Offensive Security</b><br/>
 <sub>Web &amp; API pentesting<br/>OWASP Top 10 / API Top 10<br/>Recon &amp; exploitation<br/>Vulnerability reporting</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="56" /><br/>
+<img src="https://api.iconify.design/tabler/code.svg?color=%23a855f7" width="52" /><br/>
 <b>Development</b><br/>
 <sub>Python automation &amp; tooling<br/>Node.js REST / GraphQL APIs<br/>Rust for fast, safe tools<br/>Secure-by-design code</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="56" /><br/>
+<img src="https://api.iconify.design/tabler/database.svg?color=%23a855f7" width="52" /><br/>
 <b>Databases</b><br/>
 <sub>PostgreSQL &amp; MySQL<br/>MongoDB &amp; Redis<br/>Schema design &amp; hardening<br/>SQLi / NoSQLi testing</sub>
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="32" /> Tech Stack
+## <img src="https://api.iconify.design/tabler/code.svg?color=%23a855f7" width="26" /> Tech Stack
 
 <div align="center">
 
-**Languages &amp; Frameworks**
-
+<sub><b>LANGUAGES &amp; FRAMEWORKS</b></sub><br/>
 <img src="https://skillicons.dev/icons?i=py,nodejs,rust,ts,js,go,bash,express,fastapi,flask&theme=dark" />
 
-**Databases**
-
+<sub><b>DATABASES</b></sub><br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" />
 
-**Platforms &amp; Tools**
-
+<sub><b>PLATFORMS &amp; TOOLS</b></sub><br/>
 <img src="https://skillicons.dev/icons?i=linux,kali,docker,nginx,aws,git,github,postman,vscode&theme=dark" />
 
 </div>
 
----
+<br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" width="32" /> Hacker Arsenal
+## <img src="https://api.iconify.design/tabler/tools.svg?color=%23a855f7" width="26" /> Security Toolkit
 
 <div align="center">
 
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=557C94)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633)
-![Metasploit](https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=2596CD)
-![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7)
-![Nmap](https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=gnubash&logoColor=00ff41)
-![OWASP](https://img.shields.io/badge/OWASP-0d1117?style=for-the-badge&logo=owasp&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-0d1117?style=for-the-badge&logo=swagger&logoColor=85EA2D)
-![GraphQL](https://img.shields.io/badge/GraphQL-0d1117?style=for-the-badge&logo=graphql&logoColor=E10098)
-![JWT](https://img.shields.io/badge/JWT-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-1e1033?style=for-the-badge&logo=kalilinux&logoColor=c084fc)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-1e1033?style=for-the-badge&logo=burpsuite&logoColor=c084fc)
+![Metasploit](https://img.shields.io/badge/Metasploit-1e1033?style=for-the-badge&logo=metasploit&logoColor=c084fc)
+![Wireshark](https://img.shields.io/badge/Wireshark-1e1033?style=for-the-badge&logo=wireshark&logoColor=c084fc)
+![Nmap](https://img.shields.io/badge/Nmap-1e1033?style=for-the-badge&logo=gnubash&logoColor=c084fc)
+![OWASP](https://img.shields.io/badge/OWASP-1e1033?style=for-the-badge&logo=owasp&logoColor=c084fc)
+![Postman](https://img.shields.io/badge/Postman-1e1033?style=for-the-badge&logo=postman&logoColor=c084fc)
+![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-1e1033?style=for-the-badge&logo=swagger&logoColor=c084fc)
+![GraphQL](https://img.shields.io/badge/GraphQL-1e1033?style=for-the-badge&logo=graphql&logoColor=c084fc)
+![JWT](https://img.shields.io/badge/JWT-1e1033?style=for-the-badge&logo=jsonwebtokens&logoColor=c084fc)
 
 </div>
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="28" /> Training Grounds &amp; Certifications
+### <img src="https://api.iconify.design/tabler/bug.svg?color=%23a855f7" width="22" /> Training Grounds &amp; Certifications
 
 <div align="center">
 
 <!-- Link these to your own public profiles -->
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
-[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger%20Academy-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)](https://portswigger.net/web-security)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-a855f7?style=for-the-badge&logo=hackthebox&logoColor=white)](https://app.hackthebox.com/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-a855f7?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger%20Academy-a855f7?style=for-the-badge&logo=portswigger&logoColor=white)](https://portswigger.net/web-security)
 
 <!-- Add only certs you actually hold. Copy this line and change the text:
-![OSCP](https://img.shields.io/badge/OSCP-Certified-00ff41?style=for-the-badge&labelColor=0d1117)
+![OSCP](https://img.shields.io/badge/OSCP-Certified-a855f7?style=for-the-badge&labelColor=3b0764)
 -->
 
 </div>
 
----
+<br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="32" /> GitHub Trophies
+## <img src="https://api.iconify.design/tabler/trophy.svg?color=%23a855f7" width="26" /> GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=RootXecution&theme=matrix&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" />
+<img src="https://github-trophies.vercel.app/?username=RootXecution&theme=dracula&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" width="100%" />
 
 </div>
 
----
+<br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" /> GitHub Stats
+## <img src="https://api.iconify.design/tabler/chart-bar.svg?color=%23a855f7" width="26" /> GitHub Stats
 
 <div align="center">
 
-<img src="https://github-stats-alpha.vercel.app/api?username=RootXecution&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" height="170" />
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=RootXecution&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" height="170" />
+<img src="https://github-stats-alpha.vercel.app/api?username=RootXecution&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=c084fc&text_color=c9d1d9" height="170" />
+<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=RootXecution&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9" height="170" />
 
-<img src="https://streak-stats.demolab.com?user=RootXecution&theme=dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&dates=8b949e" width="70%" />
+<img src="https://streak-stats.demolab.com?user=RootXecution&theme=dark&hide_border=true&background=0d1117&ring=a855f7&fire=c084fc&currStreakNum=f5f3ff&currStreakLabel=a855f7&sideNums=f5f3ff&sideLabels=c9d1d9&dates=8b949e&stroke=3b0764" width="70%" />
 
-<img src="https://ghchart.rshah.org/00ff41/RootXecution" width="100%" alt="contribution chart" />
+<img src="https://ghchart.rshah.org/a855f7/RootXecution" width="100%" alt="contribution chart" />
 
 </div>
 
----
+<br/>
 
-## 🐍 Contribution Snake
+## <img src="https://api.iconify.design/tabler/route.svg?color=%23a855f7" width="26" /> Contribution Snake
 
 <div align="center">
 
-<!-- Needs the workflow in .github/workflows/snake.yml (runs daily, first run: Actions tab → "Generate Snake" → Run workflow) -->
+<!-- Made by .github/workflows/snake.yml, refreshed daily -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RootXecution/RootXecution/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RootXecution/RootXecution/output/github-snake.svg" />
@@ -153,25 +149,25 @@
 
 </div>
 
----
+<br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Envelope%20with%20Arrow.png" width="32" /> Connect
+## <img src="https://api.iconify.design/tabler/mail.svg?color=%23a855f7" width="26" /> Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-RootXecution-00ff41?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/RootXecution)
+[![GitHub](https://img.shields.io/badge/GitHub-RootXecution-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=3b0764)](https://github.com/RootXecution)
 
 <!-- Uncomment and replace the # with your links:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=protonmail&logoColor=00ff41)](#)
-[![Blog](https://img.shields.io/badge/Write--ups-0d1117?style=for-the-badge&logo=medium&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1033?style=for-the-badge&logo=linkedin&logoColor=c084fc)](#)
+[![X](https://img.shields.io/badge/X-1e1033?style=for-the-badge&logo=x&logoColor=c084fc)](#)
+[![Email](https://img.shields.io/badge/Email-1e1033?style=for-the-badge&logo=protonmail&logoColor=c084fc)](#)
+[![Blog](https://img.shields.io/badge/Write--ups-1e1033?style=for-the-badge&logo=medium&logoColor=c084fc)](#)
 -->
 
 <br/>
 
-> 🔐 *All testing is done legally, with permission, under responsible disclosure.*
+<sub>All testing is done legally, with permission, under responsible disclosure.</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:0b3d1f,100:0d1117&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,55:3b0764,100:0d1117&height=120&section=footer" width="100%" />
