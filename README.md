@@ -28,10 +28,10 @@
 ```yaml
 name:      RootXecution
 role:      Penetration Tester & Developer
-focus:     [Web & API security, Recon, Exploitation, Secure code]
+focus:     [Web & API security, Recon, Exploitation]
 languages: [Python, Node.js, Rust, TypeScript, Go, Bash]
 databases: [PostgreSQL, MySQL, MongoDB, Redis, SQLite]
-motto:     "If it has an endpoint, I'll find the way in, then help you close it."
+motto:     "Find the way in. Then help close it."
 ```
 
 <br/>
